@@ -3,42 +3,189 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="AEROIPN, prototipo académico de aerolínea y centro de operaciones." />
-  <title>AEROIPN | </title>
+  <meta name="description" content="AEROIPN (AeroDatos), prototipo académico de aerolínea, reservaciones y centro de operaciones — 3CV4 ISC ESCOM IPN." />
+  <title>AEROIPN | Reservaciones y Operación de Vuelos</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="header" id="inicio">
     <a class="logo" href="#inicio" aria-label="Aeroipn inicio"><span class="logo-mark">✈</span> AEROIPN<span class="logo-dot">.</span></a>
     <nav class="nav" aria-label="Navegación principal">
-      <a href="#vuelos">Vuelos</a><a href="#destinos">Destinos</a><a href="#servicios">Servicios</a>
+      <a href="#vuelos">Vuelos</a>
+      <a href="#destinos">Destinos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#modelo-bd">Modelo BD</a>
     </nav>
     <a class="nav-cta" href="#vuelos">Explorar vuelos <span>↗</span></a>
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
   </header>
+
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-sky"><div class="sun-glow"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="plane-shape" aria-hidden="true">✈</div></div>
-      <div class="hero-content container"></p><h1 id="hero-title">Tu próximo destino<br/><em>.</em></h1><p>Descubre nuevas rutas y vive nuevas experiencias.</p><a href="#vuelos" class="hero-link">Encuentra tu próximo vuelo <span>↗</span></a></div>
+      <div class="hero-sky">
+        <div class="sun-glow"></div>
+        <div class="cloud cloud-a"></div>
+        <div class="cloud cloud-b"></div>
+        <div class="plane-shape" aria-hidden="true">✈</div>
+      </div>
+      <div class="hero-content container">
+        <h1 id="hero-title">Tu próximo destino<br/><em>.</em></h1>
+        <p>Descubre nuevas rutas y vive nuevas experiencias.</p>
+        <a href="#vuelos" class="hero-link">Encuentra tu próximo vuelo <span>↗</span></a>
+      </div>
       <div class="hero-counter">01 <span>/ 03</span></div>
     </section>
+
     <section class="search-section container" id="vuelos" aria-labelledby="search-title">
-      <div class="search-heading"><div><p class="eyebrow">PLANEA TU VIAJE</p><h2 id="search-title">¿A dónde volamos?</h2></div><span class="demo-label">Buscador de demostración</span></div>
+      <div class="search-heading">
+        <div>
+          <p class="eyebrow">PLANEA TU VIAJE</p>
+          <h2 id="search-title">¿A dónde volamos?</h2>
+        </div>
+        <span class="demo-label">Buscador de demostración</span>
+      </div>
       <form class="search-form" id="flight-form">
-        <label>Origen<select id="origin" required><option value="">Selecciona origen</option><option>Ciudad de México</option><option>Guadalajara</option><option>Cancún</option><option>Monterrey</option></select></label>
-        <label>Destino<select id="destination" required><option value="">Selecciona destino</option><option>Ciudad de México</option><option>Guadalajara</option><option>Cancún</option><option>Monterrey</option></select></label>
+        <label>Origen
+          <select id="origin" required>
+            <option value="">Selecciona origen</option>
+            <option>Ciudad de México</option>
+            <option>Guadalajara</option>
+            <option>Cancún</option>
+            <option>Monterrey</option>
+          </select>
+        </label>
+        <label>Destino
+          <select id="destination" required>
+            <option value="">Selecciona destino</option>
+            <option>Ciudad de México</option>
+            <option>Guadalajara</option>
+            <option>Cancún</option>
+            <option>Monterrey</option>
+          </select>
+        </label>
         <label>Fecha de salida<input id="date" type="date" required /></label>
-        <label>Pasajeros<select id="passengers"><option>1 pasajero</option><option>2 pasajeros</option><option>3 pasajeros</option><option>4 pasajeros</option></select></label>
+        <label>Pasajeros
+          <select id="passengers">
+            <option>1 pasajero</option>
+            <option>2 pasajeros</option>
+            <option>3 pasajeros</option>
+            <option>4 pasajeros</option>
+          </select>
+        </label>
         <button type="submit" class="search-button">Buscar vuelos <span>↗</span></button>
-      </form><p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </form>
+      <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
     </section>
-    <section class="destinations container" id="destinos"><div class="section-top"><div><p class="eyebrow">EXPLORA </p><h2>Destinos que inspiran.</h2></div>      <div class="destination-grid"><article class="destination-card cancun"><div class="destination-image"><span class="destination-number">01 / DESTINO</span><div class="beach-art"><div class="beach-water"></div><div class="beach-sand"></div></div></div><div class="destination-info"><div><h3>Cancún</h3><p>Quintana Roo, México</p></div><span>↗</span></div></article>
-      <article class="destination-card cdmx"><div class="destination-image"><span class="destination-number">02 / DESTINO</span><div class="city-art"><span class="tower t1"></span><span class="tower t2"></span><span class="tower t3"></span><span class="tower t4"></span><span class="tower t5"></span></div></div><div class="destination-info"><div><h3>Ciudad de México</h3><p>Ciudad de México, México</p></div><span>↗</span></div></article>
-      <article class="destination-card gdl"><div class="destination-image"><span class="destination-number">03 / DESTINO</span><div class="church-art"><span class="spire s1"></span><span class="spire s2"></span><span class="church-body"></span></div></div><div class="destination-info"><div><h3>Guadalajara</h3><p>Jalisco, México</p></div><span>↗</span></div></article></div>
+
+    <section class="destinations container" id="destinos">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">EXPLORA</p>
+          <h2>Destinos que inspiran.</h2>
+        </div>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card cancun">
+          <div class="destination-image">
+            <span class="destination-number">01 / DESTINO</span>
+            <div class="beach-art"><div class="beach-water"></div><div class="beach-sand"></div></div>
+          </div>
+          <div class="destination-info">
+            <div><h3>Cancún</h3><p>Quintana Roo, México</p></div>
+            <span>↗</span>
+          </div>
+        </article>
+        <article class="destination-card cdmx">
+          <div class="destination-image">
+            <span class="destination-number">02 / DESTINO</span>
+            <div class="city-art"><span class="tower t1"></span><span class="tower t2"></span><span class="tower t3"></span><span class="tower t4"></span><span class="tower t5"></span></div>
+          </div>
+          <div class="destination-info">
+            <div><h3>Ciudad de México</h3><p>Ciudad de México, México</p></div>
+            <span>↗</span>
+          </div>
+        </article>
+        <article class="destination-card gdl">
+          <div class="destination-image">
+            <span class="destination-number">03 / DESTINO</span>
+            <div class="church-art"><span class="spire s1"></span><span class="spire s2"></span><span class="church-body"></span></div>
+          </div>
+          <div class="destination-info">
+            <div><h3>Guadalajara</h3><p>Jalisco, México</p></div>
+            <span>↗</span>
+          </div>
+        </article>
+      </div>
     </section>
-    <section class="services" id="servicios"><div class="container"><div class="section-top"><div></div><p>Una experiencia pensada para acompañarte antes, durante y después de tu vuelo.</p></div><div class="services-grid"><article><span class="service-icon">▣</span><h3>Reservaciones</h3><p>Organiza tus viajes desde un solo lugar.</p></article><article><span class="service-icon">▦</span><h3>Selección de asientos</h3><p>Elige cómo quieres disfrutar el trayecto.</p></article><article><span class="service-icon">▤</span><h3>Equipaje</h3><p>Consulta y administra la información de tu equipaje.</p></article><article><span class="service-icon">✈</span><h3>Estado de vuelos</h3><p>Mantente al tanto de tu itinerario.</p></article></div></div></section>
+
+    <section class="services" id="servicios">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow">OPERACIÓN Y RESERVAS</p>
+            <h2>Servicios AEROIPN</h2>
+          </div>
+          <p>Una experiencia pensada para acompañarte antes, durante y después de tu vuelo.</p>
+        </div>
+        <div class="services-grid">
+          <article><span class="service-icon">▣</span><h3>Reservaciones</h3><p>Organiza tus viajes desde un solo lugar.</p></article>
+          <article><span class="service-icon">▦</span><h3>Selección de asientos</h3><p>Elige cómo quieres disfrutar el trayecto.</p></article>
+          <article><span class="service-icon">▤</span><h3>Equipaje</h3><p>Consulta y administra la información de tu equipaje.</p></article>
+          <article><span class="service-icon">✈</span><h3>Estado de vuelos</h3><p>Mantente al tanto de tu itinerario.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="modelo-bd" style="padding-top: 3rem; padding-bottom: 3rem;">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">ARQUITECTURA DE DATOS · POSTGRESQL 16</p>
+          <h2>Modelado EER y Esquema Relacional (AeroDatos)</h2>
+        </div>
+        <p>ESCOM · IPN · Grupo 3CV4_ISC — Integrantes: Medina Angeles Carlos Antonio, Campos Ramírez Daniela y Rivera Martínez Carlos.</p>
+      </div>
+
+      <div style="display: grid; gap: 1.5rem; margin-top: 1.5rem;">
+        <article style="background: #fff; border-radius: 12px; padding: 1.25rem; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
+          <h3>Diagrama Entidad-Relación Extendido (EER)</h3>
+          <p>Incluye aeropuertos, rutas, aeronaves, asientos, vuelos, escalas, tripulación (jerarquía disjunta y total de pilotos y sobrecargos), pasajeros, reservaciones, boletos, check-in y equipaje.</p>
+          <img src="diagrama-eer.png" alt="Diagrama EER del sistema AeroIPN / AeroDatos" style="width: 100%; max-width: 100%; height: auto; border-radius: 8px; margin-top: 0.75rem;" />
+        </article>
+
+        <article style="background: #fff; border-radius: 12px; padding: 1.25rem; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
+          <h3>Diagrama Relacional</h3>
+          <p>Transformación relacional aplicada bajo reglas R1–R9 con llaves primarias, foráneas, unicidad y restricciones de dominio.</p>
+          <img src="diagrama-relacional.png" alt="Diagrama relacional del sistema AeroIPN / AeroDatos" style="width: 100%; max-width: 100%; height: auto; border-radius: 8px; margin-top: 0.75rem;" />
+        </article>
+      </div>
+    </section>
   </main>
-  <footer><div class="container footer-inner"><div><a class="logo" href="#inicio"><span class="logo-mark">✈</span> AEROIPN<span class="logo-dot">.</span></a><p>Tu próximo destino comienza aquí.</p></div><div class="footer-links"><a href="#inicio">Inicio</a><a href="#destinos">Destinos</a><a href="#servicios">Servicios</a></div></div><div class="container footer-bottom">© <span id="year"></span> AEROIPN · Proyecto académico de Bases de Datos · </div></footer>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="#inicio"><span class="logo-mark">✈</span> AEROIPN<span class="logo-dot">.</span></a>
+        <p>Tu próximo destino comienza aquí · Proyecto académico 3CV4_ISC (ESCOM - IPN).</p>
+        <p><strong>Equipo:</strong> Medina Angeles Carlos Antonio · Campos Ramírez Daniela · Rivera Martínez Carlos</p>
+        <p>
+          <a href="https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC" target="_blank" rel="noopener noreferrer">Repositorio del proyecto (GitHub)</a>
+          ·
+          <!-- Reemplaza el href de abajo con la URL exacta del fork asignado si cambia -->
+          <a href="https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC" target="_blank" rel="noopener noreferrer">Repositorio Fork asignado</a>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#vuelos">Vuelos</a>
+        <a href="#destinos">Destinos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#modelo-bd">Modelo BD</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      © <span id="year"></span> AEROIPN · Proyecto académico de Bases de Datos · Medina Angeles Carlos Antonio · Campos Ramírez Daniela · Rivera Martínez Carlos
+    </div>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
