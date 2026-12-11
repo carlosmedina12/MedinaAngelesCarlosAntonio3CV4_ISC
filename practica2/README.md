@@ -17,7 +17,9 @@
 - Artículo de referencia: Villa Vargas, J. M., Hurtado Avilés, G., y Climent Hernández, J. A. (2026). Cuando México tiembla: la historia contada por los datos. *AZCATL Revista de Divulgación de la Ciencia, la Ingeniería y la Innovación*, 4(6), 28–33. https://doi.org/10.24275/AZC2026E1004
 
 ## Proyecto propio
-*(agregar aquí una descripción breve del proyecto propio del equipo, basado en el caso de estudio de la Práctica 1)*
+**AeroDatos (AEROIPN)** es un sistema de gestión de operaciones y reservaciones para una aerolínea comercial basado en el caso de estudio de la Práctica 1. El modelo administra el catálogo de aeropuertos (códigos IATA), rutas aéreas con origen y destino distintos, aeronaves y distribución de asientos por clase y ubicación, vuelos programados con sus escalas secuenciales, la asignación de tripulación mediante una jerarquía disjunta y total (pilotos y sobrecargos con certificaciones e idiomas), así como el registro de pasajeros, reservaciones, emisión de boletos sin duplicidad de asiento por vuelo, proceso de check-in y control de equipaje documentado y de mano.
+
+- **Diagrama EER (proyecto propio):** [diagrama-eer.png](./proyecto-propio/diagrama-eer.png)
 
 ## Índice de la práctica
 1. [Proyecto propio: requisitos ampliados](./proyecto-propio/requisitos-ampliados.pdf)
