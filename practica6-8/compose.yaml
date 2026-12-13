@@ -1,0 +1,59 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: aerodatos_p6_8_db
+    env_file:
+      - .env.example
+      - path: .env
+        required: false
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-aerodatos}
+      POSTGRES_USER: ${POSTGRES_USER:-app_aerodatos}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_local}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata_p6_8:/var/lib/postgresql/data
+      - ./practica6-8/migraciones:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-app_aerodatos} -d $${POSTGRES_DB:-aerodatos}"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+  runner:
+    image: postgres:16-alpine
+    container_name: aerodatos_p6_8_runner
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - .env.example
+      - path: .env
+        required: false
+    environment:
+      PGHOST: db
+      PGPORT: 5432
+      PGDATABASE: ${POSTGRES_DB:-aerodatos}
+      PGUSER: ${POSTGRES_USER:-app_aerodatos}
+      PGPASSWORD: ${POSTGRES_PASSWORD:-change_me_local}
+    volumes:
+      - ./practica6-8:/workspace/practica6-8
+    working_dir: /workspace
+    command: >
+      sh -c '
+        set -e
+        for f in /workspace/practica6-8/consultas/*.sql; do
+          if [ -f "$$f" ]; then
+            echo "=== Ejecutando $$f ==="
+            psql -v ON_ERROR_STOP=1 -f "$$f"
+          fi
+        done
+        if [ -f /workspace/practica6-8/relax/exportar-grupo.sh ]; then
+          echo "=== Regenerando grupo.txt ==="
+          sh /workspace/practica6-8/relax/exportar-grupo.sh
+        fi
+      '
+
+volumes:
+  pgdata_p6_8:
