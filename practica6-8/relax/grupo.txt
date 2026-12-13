@@ -1,0 +1,27 @@
+aeropuerto = [
+codigo_iata: string, nombre: string, ciudad: string, pais: string
+'MEX', 'AICM Benito Juárez', 'Ciudad de México', 'México'
+'GDL', 'Aeropuerto Miguel Hidalgo', 'Guadalajara', 'México'
+'MTY', 'Aeropuerto Mariano Escobedo', 'Monterrey', 'México'
+'CUN', 'Aeropuerto Internacional de Cancún', 'Cancún', 'México'
+'TIJ', 'Aeropuerto Abelardo L. Rodríguez', 'Tijuana', 'México'
+'BJX', 'Aeropuerto del Bajío', 'León', 'México'
+'MID', 'Aeropuerto Manuel Crescencio Rejón', 'Mérida', 'México'
+'PVR', 'Aeropuerto Gustavo Díaz Ordaz', 'Puerto Vallarta', 'México'
+'SJD', 'Aeropuerto Internacional de Los Cabos', 'San José del Cabo', 'México'
+'JFK', 'John F. Kennedy International', 'Nueva York', 'Estados Unidos'
+]
+
+pasajero = [
+id_pasajero: number, nombre: string, apellido_paterno: string, numero_pasaporte: string, nacionalidad: string
+1, 'Sofía', 'Ramírez', 'P100001', 'Mexicana'
+2, 'Mateo', 'Hernández', 'P100002', 'Mexicana'
+3, 'Valentina', 'López', 'P100003', 'Mexicana'
+4, 'Sebastián', 'Martínez', 'P100004', 'Mexicana'
+5, 'Camila', 'García', 'P100005', 'Mexicana'
+6, 'Diego', 'Torres', 'P100006', 'Mexicana'
+7, 'Renata', 'Flores', 'P100007', 'Mexicana'
+8, 'Emiliano', 'Reyes', 'P100008', 'Mexicana'
+9, 'Isabella', 'Morales', 'P100009', 'Mexicana'
+10, 'Santiago', 'Castillo', 'P100010', 'Mexicana'
+]
