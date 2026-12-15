@@ -9,7 +9,6 @@ RUN a2enmod rewrite
 
 COPY index.html styles.css script.js /var/www/html/
 COPY api/ /var/www/html/api/
-COPY assets/ /var/www/html/assets/
 
 RUN chown -R www-data:www-data /var/www/html
 
