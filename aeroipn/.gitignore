@@ -1,0 +1,17 @@
+# Credenciales privadas
+.env
+.env.*
+!.env.example
+
+# Respaldos
+*respaldo*
+*.bak
+*.dump
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuraciones locales
+.vscode/
+.idea/
