@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+.env.*
+*respaldo*
+*.bak
+*.dump
+*.log
+*.tmp
+db/
+compose.yaml
+Dockerfile
+.vscode/
+.idea/

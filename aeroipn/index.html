@@ -19,19 +19,108 @@
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-sky"><div class="sun-glow"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="plane-shape" aria-hidden="true">✈</div></div>
-      <div class="hero-content container"></p><h1 id="hero-title">Tu próximo destino<br/><em>.</em></h1><p>Descubre nuevas rutas y vive nuevas experiencias.</p><a href="#vuelos" class="hero-link">Encuentra tu próximo vuelo <span>↗</span></a></div>
+     <div class="hero-content container"><h1 id="hero-title">Tu próximo destino<br/><em>.</em></h1><p>Descubre nuevas rutas y vive nuevas experiencias.</p><a href="#vuelos" class="hero-link">Encuentra tu próximo vuelo <span>↗</span></a></div>
       <div class="hero-counter">01 <span>/ 03</span></div>
     </section>
     <section class="search-section container" id="vuelos" aria-labelledby="search-title">
       <div class="search-heading"><div><p class="eyebrow">PLANEA TU VIAJE</p><h2 id="search-title">¿A dónde volamos?</h2></div><span class="demo-label">Buscador de demostración</span></div>
-      <form class="search-form" id="flight-form">
-        <label>Origen<select id="origin" required><option value="">Selecciona origen</option><option>Ciudad de México</option><option>Guadalajara</option><option>Cancún</option><option>Monterrey</option></select></label>
-        <label>Destino<select id="destination" required><option value="">Selecciona destino</option><option>Ciudad de México</option><option>Guadalajara</option><option>Cancún</option><option>Monterrey</option></select></label>
-        <label>Fecha de salida<input id="date" type="date" required /></label>
-        <label>Pasajeros<select id="passengers"><option>1 pasajero</option><option>2 pasajeros</option><option>3 pasajeros</option><option>4 pasajeros</option></select></label>
-        <button type="submit" class="search-button">Buscar vuelos <span>↗</span></button>
-      </form><p class="form-message" id="form-message" role="status" aria-live="polite"></p>
-    </section>
+   <form class="search-form" id="flight-form">
+
+    <label>
+        Origen
+        <select id="origin">
+            <option value="">Todos los orígenes</option>
+        </select>
+    </label>
+
+    <label>
+        Destino
+        <select id="destination">
+            <option value="">Todos los destinos</option>
+        </select>
+    </label>
+
+    <label>
+        Fecha de salida
+        <input type="date" id="date">
+    </label>
+
+    <label>
+        Tipo de vuelo
+        <select id="flight-type">
+            <option value="">Todos los vuelos</option>
+            <option value="Nacional">Nacional</option>
+            <option value="Internacional">Internacional</option>
+            <option value="Charter">Chárter</option>
+        </select>
+    </label>
+
+    <button type="submit" class="search-button">
+        Buscar vuelos
+    </button>
+
+</form>
+
+<div class="results-heading">
+    <h3>Vuelos disponibles</h3>
+    <span id="flight-count"></span>
+</div>
+
+<p id="search-message" role="status"></p>
+
+<div id="flight-results" class="flight-results"></div>
+
+<section id="reservation-panel" hidden>
+
+    <h3>Completa tu reservación</h3>
+
+    <p id="selected-flight"></p>
+
+    <form id="reservation-form" class="reservation-form">
+
+        <label>
+            Nombre del pasajero
+            <input type="text" id="name"
+                   maxlength="100"
+                   placeholder="Pasajero de prueba"
+                   required>
+        </label>
+
+        <label>
+            Correo electrónico
+            <input type="email" id="email"
+                   maxlength="150"
+                   placeholder="pasajero@example.com"
+                   required>
+        </label>
+
+        <label>
+            Teléfono (opcional)
+            <input type="tel" id="phone"
+                   maxlength="20"
+                   placeholder="5550000000">
+        </label>
+
+        <p class="reservation-note">
+    Una persona por reservación.
+    AEROIPN es un proyecto académico.
+    Las reservaciones son simuladas.
+    Utiliza datos ficticios y correos con dominio @example.com.
+    El teléfono es opcional.
+</p>
+
+        <button type="submit" class="search-button">
+            Registrar reservación
+        </button>
+
+    </form>
+
+</section>
+
+<p class="form-message" id="form-message"
+   role="status" aria-live="polite"></p>
+
+  </section>
     <section class="destinations container" id="destinos"><div class="section-top"><div><p class="eyebrow">EXPLORA </p><h2>Destinos que inspiran.</h2></div>      <div class="destination-grid"><article class="destination-card cancun"><div class="destination-image"><span class="destination-number">01 / DESTINO</span><div class="beach-art"><div class="beach-water"></div><div class="beach-sand"></div></div></div><div class="destination-info"><div><h3>Cancún</h3><p>Quintana Roo, México</p></div><span>↗</span></div></article>
       <article class="destination-card cdmx"><div class="destination-image"><span class="destination-number">02 / DESTINO</span><div class="city-art"><span class="tower t1"></span><span class="tower t2"></span><span class="tower t3"></span><span class="tower t4"></span><span class="tower t5"></span></div></div><div class="destination-info"><div><h3>Ciudad de México</h3><p>Ciudad de México, México</p></div><span>↗</span></div></article>
       <article class="destination-card gdl"><div class="destination-image"><span class="destination-number">03 / DESTINO</span><div class="church-art"><span class="spire s1"></span><span class="spire s2"></span><span class="church-body"></span></div></div><div class="destination-info"><div><h3>Guadalajara</h3><p>Jalisco, México</p></div><span>↗</span></div></article></div>
