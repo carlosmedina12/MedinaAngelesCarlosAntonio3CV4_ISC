@@ -71,7 +71,7 @@ El Idrissi, B., Baïna, S., Mamouny, A., & Elmaallam, M. (2022). RDF/OWL storage
 
 # Prácticas anteriores
 
-# Práctica 1: Bases de Datos
+# Bases de Datos — AeroIPN
 
 ## Datos de los estudiantes
 
@@ -91,9 +91,39 @@ El Idrissi, B., Baïna, S., Mamouny, A., & Elmaallam, M. (2022). RDF/OWL storage
 * 2025630428
 * 2022630825
 
-## Índice de la Práctica
+---
 
-1. [Ejercicio 1: Control de Versiones con Git y GitHub](./Ejercicio1evidencias.pdf)
+## Índice de Prácticas y Proyecto
+
+1. [Práctica 1: Fundamentos, Entorno y Modelo ER](#práctica-1-bases-de-datos)
+2. [Práctica 2: Descripción de Proyecto Propio](./practica2)
+3. [Práctica 3: Documentación Completa AeroIPN](./practica3/proyecto-propio)
+4. [Práctica 4: Entrega y Documentación](./practica4)
+5. [Práctica 5: Pruebas de Llaves Foráneas y DML](./practica5)
+6. [Prácticas 6–8: Desarrollo y Consultas Avanzadas](./practica6-8)
+7. [Entrega Final y Presentación](./Entrega_Final/Presentacion)
+
+---
+
+## Proyecto AeroIPN y Entorno
+
+1. [Aplicación Web AeroIPN (`index.html`)](./aeroipn)
+2. [Configuración del Entorno PostgreSQL](./entorno)
+3. [Migraciones y Permisos SQL](./migraciones)
+4. [Documentación Técnica (`docs`)](./docs)
+5. [Diagrama Entidad-Relación](./diagrama-er.png)
+6. [Script de Poblado (`poblar.sh`)](./poblar.sh)
+7. [Docker Compose (`compose.yaml`)](./compose.yaml)
+
+---
+
+## Prácticas anteriores
+
+## Práctica 1: Bases de Datos
+
+### Índice de la Práctica
+
+1. [Ejercicio 1: Control de Versiones con Git y GitHub](./Control%20de%20versiones.pdf) ([Evidencias](./Ejercicio1evidencias.pdf))
 2. [Ejercicio 2: Configuración del Entorno de BD](./Ejercicio2_Entorno.pdf)
 3. [Ejercicio 3: Investigación de Conceptos de BD](./Ejercicio3_Conceptos.pdf)
 4. [Ejercicio 4: Literatura Científica Arbitrada](./Ejercicio4_Articulo.pdf)
@@ -101,12 +131,5 @@ El Idrissi, B., Baïna, S., Mamouny, A., & Elmaallam, M. (2022). RDF/OWL storage
 
 ## Estado del Proyecto
 
-* Ejercicio 1: Completado y revisado mediante Pull Request.
-* Ejercicio 2: Completado. Configuración del entorno de PostgreSQL mediante Docker.
-* Ejercicio 3: Completado. Investigación de conceptos fundamentales de bases de datos.
-* Ejercicio 4: Completado. Revisión de literatura científica arbitrada.
-* Ejercicio 5: Completado y revisado mediante Pull Request.
-
-## Evidencias
-
-Las evidencias de los ejercicios se encuentran en los archivos PDF incluidos en este repositorio.
+* **Proyecto:** AeroIPN
+* **Estado:** Entregado / Completado
